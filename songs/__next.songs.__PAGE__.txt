@@ -1,0 +1,46 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0jrzb23ieugm4.js"
+3:"/_next/static/chunks/2y5euiqgbz7u_.js"
+4:I[40253,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:"/_next/static/chunks/2k-cq_41tsxc1.js"
+8:I[22016,["$2","$3","$7"],""]
+f:I[72057,["$2","$3","$7"],"default"]
+10:I[97367,["$2","$3"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2","$3"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2","$3"],"$16"]
+:HL["/_next/static/chunks/0o6_5p4bhkqkz.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"songs","data-station":"songs","data-tone":"ox","children":[["$","div",null,{"className":"songs-top","children":[["$","h1",null,{"children":"השירים"}],["$","p",null,{"children":"כתבתי, ניגנתי והקלטתי. לחצו על שיר, וכל מיתר בגיטרה ירטוט עם הצלילים שלו."}]]}],["$","$Lf",null,{}],["$","div",null,{"className":"songs-end","children":[["$","p",null,{"children":"רוצים לכתוב שיר משלכם?"}],["$","$L8",null,{"href":"/booking","className":"btn btn-big","children":["$","span",null,{"children":"קביעת שיעור"}]}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2k-cq_41tsxc1.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":"songs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0o6_5p4bhkqkz.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0jrzb23ieugm4.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2y5euiqgbz7u_.js","async":true}]],["$","html",null,{"lang":"he","dir":"rtl","className":"keZG-q_variable","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.dataset.loaded='1'},3200)"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"ליאור פוזילוב, שיעורי גיטרה\",\"description\":\"שיעורי גיטרה עם ליאור פוזילוב, מוזיקאי יוצר. מתחילים משיר שאתם אוהבים, אצלכם בבית או אונליין.\",\"url\":\"https://borafuz-glitch.github.io\",\"founder\":{\"@type\":\"Person\",\"name\":\"ליאור פוזילוב\",\"jobTitle\":\"מורה לגיטרה ומוזיקאי\"}}"}}],["$","a",null,{"className":"skip","href":"#main","children":"דלגו לתוכן"}],["$","$L4",null,{}],["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"finale","data-station":"finale","data-tone":"ox","children":[["$","h1",null,{"className":"big","children":["מיתר",["$","br",null,{}],"נקרע"]}],["$","p",null,{"children":"לא מצאנו את העמוד שחיפשתם."}],["$","$L8",null,{"href":"/","className":"btn btn-big","children":["$","span",null,{"children":"לדף הבית"}]}]]}],[]]}]}],["$","footer",null,{"className":"foot","data-tone":"ox","data-solid":true,"children":[["$","div",null,{"className":"foot-strings","aria-hidden":"true","children":[["$","i","1",{"style":{"height":1.05}}],["$","i","2",{"style":{"height":1.5}}],["$","i","3",{"style":{"height":1.9500000000000002}}],["$","i","4",{"style":{"height":2.4}}],["$","i","5",{"style":{"height":2.85}}],["$","i","6",{"style":{"height":3.3000000000000003}}]]}],["$","div",null,{"className":"foot-row","children":[["$","div",null,{"className":"foot-brand","children":[["$","svg",null,{"viewBox":"0 0 84 118","className":"mark ","aria-hidden":true,"children":[["$","g",null,{"fill":"currentColor","children":[["$","path",null,{"d":"M12.5 1.5h21L30 25H16Z"}],["$","circle",null,{"cx":"7.4","cy":"7.4","r":"3.6"}],["$","circle",null,{"cx":"8.3","cy":"17","r":"3.6"}],["$","circle",null,{"cx":"38.6","cy":"7.4","r":"3.6"}],["$","circle",null,{"cx":"37.7","cy":"17","r":"3.6"}],["$","path",null,{"d":"M16.5 27h13v5.6h-13zM16.5 34.6h13v5.6h-13zM16.5 42.2h13V56h-13z"}]]}],["$","path",null,{"d":"M23 56H66C68 84 54 100 34 109","fill":"none","stroke":"currentColor","strokeWidth":"17","strokeLinejoin":"round","strokeLinecap":"round"}],["$","circle",null,{"className":"mark-hole","cx":"36","cy":"80.5","r":"7.6"}]]}],["$","b",null,{"children":["ליאור",["$","br",null,{}],"פוזילוב"]}]]}],["$","address",null,{"children":[["$","mark",null,{"className":"tbd","children":["הטלפון של ליאור",": יעודכן"]}],["$","mark",null,{"className":"tbd","children":["המייל של ליאור",": יעודכן"]}],["$","mark",null,{"className":"tbd","children":["אזור ההגעה",": יעודכן"]}]]}],["$","nav",null,{"aria-label":"תחתון","children":[["$","$L8",null,{"href":"/about","children":"אודות"}],["$","$L8",null,{"href":"/songs","children":"השירים"}],["$","$L8",null,{"href":"/booking","children":"קביעת שיעור"}],["$","$L8",null,{"href":"/contact","children":"צור קשר"}],["$","$L8",null,{"href":"/accessibility","children":"נגישות"}],["$","$L8",null,{"href":"/privacy","children":"פרטיות"}]]}]]}],["$","p",null,{"className":"foot-note","children":"התמונות והסרטונים באתר נוצרו ב-AI."}]]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#2a070a"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"השירים · ליאור פוזילוב"}],["$","meta","1",{"name":"description","content":"השירים שליאור פוזילוב כתב והקליט. מנגנים שיר, והגיטרה רוטטת איתו."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://borafuz-glitch.github.io/songs"}],["$","meta","4",{"property":"og:title","content":"תנגנו שיר · שיעורי גיטרה עם ליאור פוזילוב"}],["$","meta","5",{"property":"og:description","content":"שיעורי גיטרה עם ליאור פוזילוב, מוזיקאי יוצר. מתחילים משיר שאתם אוהבים, אצלכם בבית או אונליין."}],["$","meta","6",{"property":"og:site_name","content":"ליאור פוזילוב"}],["$","meta","7",{"property":"og:locale","content":"he_IL"}],"$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}],null]}],"$L26"]}],"p":"$@27","v":null,"s":"$a"}},"u":"$@28","b":"LHohylIVZcrsb_eVBvDgj"}
+29:I[27201,["$2","$3"],"IconMark"]
+12:null
+18:["$","meta","8",{"property":"og:image","content":"https://borafuz-glitch.github.io/og.jpg"}]
+19:["$","meta","9",{"property":"og:image:width","content":"1200"}]
+1a:["$","meta","10",{"property":"og:image:height","content":"630"}]
+1b:["$","meta","11",{"property":"og:image:alt","content":"תקריב של גיטרת סאנברסט"}]
+1c:["$","meta","12",{"property":"og:type","content":"website"}]
+1d:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","14",{"name":"twitter:title","content":"תנגנו שיר · שיעורי גיטרה עם ליאור פוזילוב"}]
+1f:["$","meta","15",{"name":"twitter:description","content":"שיעורי גיטרה עם ליאור פוזילוב, מוזיקאי יוצר. מתחילים משיר שאתם אוהבים, אצלכם בבית או אונליין."}]
+20:["$","meta","16",{"name":"twitter:image","content":"https://borafuz-glitch.github.io/og.jpg"}]
+21:["$","meta","17",{"name":"twitter:image:alt","content":"תקריב של גיטרת סאנברסט"}]
+22:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+23:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+24:["$","link","20",{"rel":"icon","href":"/icon.svg?icon.28j_olksz8i2p.svg","sizes":"any","type":"image/svg+xml"}]
+25:["$","$L29","21",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+a:300
+28:true
+a:C
+c:"$undefined"
+9:"$undefined"
+27:"$undefined"
+13:"$undefined"

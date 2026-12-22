@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://borafuz-glitch.github.io/sitemap.xml
